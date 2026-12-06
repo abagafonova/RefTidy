@@ -75,6 +75,35 @@ Without clicking these buttons, no data is sent anywhere.
 
 ---
 
+## Citation style for Zotero
+
+`styles/reftidy-gost-alpha.csl` — GOST R 7.0.5-2008, alphabetically sorted bibliography.
+
+It is a modification of Maxim Yurkin's *Russian GOST R 7.0.5-2008 (numeric)*
+style. One thing is changed: the bibliography is sorted alphabetically by author
+(or by title when there is no author), and the in-text numbers follow that
+alphabetical order instead of the order of first mention. Everything else —
+field order, punctuation, Russian locale terms — is inherited unchanged.
+
+The upstream numeric style numbers entries in order of first citation, which is
+what most Russian journals ask for. Several university departments ask for the
+opposite: an alphabetical list with numeric in-text references. That is the case
+this file covers.
+
+**Install:** download the file and drop it onto the Zotero window, or
+Edit → Settings → Cite → Styles → `+`. Then pick *ГОСТ Р 7.0.5-2008 – список по
+алфавиту* in the Word plugin.
+
+**Known limitation:** CSL sorting is not script-aware, so Latin-script entries
+sort before Cyrillic ones. Russian practice is usually the reverse — Cyrillic
+block first, Latin after. With mixed-language bibliographies the final order has
+to be adjusted by hand, or the two blocks kept as separate lists.
+
+**Licence:** CC BY-SA 3.0, inherited from the upstream style. Attribution to the
+original author is kept inside the file.
+
+---
+
 ## Using it
 
 Open `RefTidy.html` in any modern browser — no installation, no server, no account required.
